@@ -1,0 +1,271 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:linear-gradient(135deg,#ffe3ef,#ffeef7,#fff7fc);
+
+    height:100vh;
+
+    overflow:hidden;
+
+    font-family:'Poppins',sans-serif;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.container{
+
+    text-align:center;
+
+    z-index:2;
+
+}
+
+h1{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:70px;
+
+    color:#ff4f87;
+
+}
+
+.subtitle{
+
+    color:#666;
+
+    margin-top:15px;
+
+    margin-bottom:30px;
+
+}
+
+.envelope{
+
+    position:relative;
+
+    width:300px;
+
+    height:200px;
+
+    margin:auto;
+
+    cursor:pointer;
+
+}
+.front{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:100%;
+
+    height:120px;
+
+    background:#ff7aa8;
+
+    border-radius:0 0 15px 15px;
+
+    z-index:3;
+
+}
+
+.letter-paper{
+
+    position:absolute;
+
+    width:250px;
+
+    height:160px;
+
+    background:white;
+
+    left:25px;
+
+    bottom:20px;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:50px;
+
+    transition:.7s;
+
+    z-index:2;
+
+}
+
+.open-button{
+
+    margin-top:20px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#ff4f87;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.open-button:hover{
+
+    transform:scale(1.05);
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+.letter{
+
+    width:700px;
+
+    max-width:90%;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.2);
+
+    animation:slideUp .8s;
+
+    text-align:left;
+
+}
+.flap{
+
+    position:absolute;
+
+    top:0;
+
+    width:0;
+
+    height:0;
+
+    border-left:150px solid transparent;
+
+    border-right:150px solid transparent;
+
+    border-top:100px solid #ff5c96;
+
+    transform-origin:top;
+
+    transition:.7s;
+
+    z-index:5;
+
+}
+
+
+
+#typedText{
+
+    margin-top:20px;
+
+    line-height:1.9;
+
+    font-size:18px;
+
+}
+
+@keyframes slideUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(80px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.heart{
+
+    position:absolute;
+
+    font-size:25px;
+
+    animation:floatUp 8s linear infinite;
+
+    opacity:.7;
+
+}
+
+@keyframes floatUp{
+
+from{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+to{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+.envelope:hover .flap{
+
+    transform: rotateX(180deg);
+
+}
+
+.envelope:hover .letter-paper{
+
+    bottom: 90px;
+
+}
